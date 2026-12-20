@@ -60,10 +60,36 @@ export default async function HomePage() {
         {featured.length === 0 && <p className="meta">No products yet.</p>}
       </section>
 
-      <section id="about" className="wrap section">
-        <h2>About</h2>
-        <p>Y2K Wave makes watches and metallic accessories inspired by early digital culture. Small runs, limited stock.</p>
-      </section>
+      <section id="about" className="section about">
+  <div className="wrap about-grid">
+    <div>
+      <p className="section-label">About Y2K Wave</p>
+      <h2>Accessories from another era</h2>
+      <p className="about-lead">
+        Y2K Wave designs watches and metallic accessories inspired by early digital culture: chrome cases, retro displays and bold silhouettes.
+      </p>
+      <p>
+        Each drop is made in a small run, so pieces stay limited. Order online, pay in cash when your parcel arrives, and follow new arrivals on Instagram.
+      </p>
+      <Link href="/shop" className="btn">Shop the collection</Link>
+    </div>
+
+    <ul className="about-points">
+      <li>
+        <strong>Small runs</strong>
+        <span>Limited quantities on every drop.</span>
+      </li>
+      <li>
+        <strong>Pay on delivery</strong>
+        <span>Pay in cash when your order arrives.</span>
+      </li>
+      <li>
+        <strong>Delivery across Algeria</strong>
+        <span>Home or stop-desk delivery to your wilaya.</span>
+      </li>
+    </ul>
+  </div>
+</section>
     </>
   );
 }

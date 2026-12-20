@@ -222,4 +222,30 @@ input[type="checkbox"], input[type="radio"] { width: auto; }
 .hero-art-text p { margin: 0; font-size: 15px; }
 @media (max-width: 800px) {
   .hero-art-text { left: 12px; right: 12px; bottom: 36px; max-width: none; }
+}/* ===== About section ===== */
+.about { background: var(--white); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.about-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 40px; align-items: start; }
+.about h2 { margin-bottom: 16px; }
+.about-lead { font-size: 18px; margin: 0 0 14px; }
+.about p { max-width: 560px; color: #333; }
+.about .btn { margin-top: 20px; }
+.about-points { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.about-points li { border: 1px solid var(--line); padding: 16px; display: grid; gap: 4px; background: var(--off); }
+.about-points strong { font-family: var(--font-display), sans-serif; font-weight: 400; text-transform: uppercase; font-size: 15px; }
+.about-points span { font-size: 14px; color: var(--chrome); }
+@media (max-width: 800px) { .about-grid { grid-template-columns: 1fr; gap: 24px; } }
+
+/* ===== Footer ===== */
+.site-footer { border-top: 1px solid var(--line); background: var(--white); padding: 48px 0 0; font-size: 14px; }
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 32px; }
+.footer-logo { height: 48px; width: auto; margin-bottom: 14px; }
+.footer-brand p { margin: 0; max-width: 320px; color: var(--chrome); }
+.site-footer h3 { font-family: var(--font-display), sans-serif; font-weight: 400; font-size: 15px; text-transform: uppercase; letter-spacing: .04em; margin: 0 0 12px; }
+.site-footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.site-footer ul a:hover { text-decoration: underline; }
+.footer-base { margin-top: 40px; border-top: 1px solid var(--line); padding: 18px 16px 24px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; font-family: var(--font-mono), monospace; font-size: 12px; color: var(--chrome); }
+.footer-base a { color: var(--black); text-decoration: underline; }
+@media (max-width: 700px) {
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .footer-brand { grid-column: 1 / -1; }
 }
