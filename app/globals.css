@@ -499,8 +499,11 @@ body {
   .hero-copy { min-height: 460px; align-content: center; }
 }/* ===== Hero: text higher on mobile (final) ===== */
 @media (max-width: 800px) {
-  .hero-copy { align-content: start; padding-top: 60px; }
+  .hero-copy { align-content: start; padding-top: 50px; }
 }/* ===== Hero: star lower on mobile (final) ===== */
 @media (max-width: 800px) {
   .hero-visual { background-position: right 20% bottom 0; }
+}/* ===== Hero: star lower on mobile, more (final) ===== */
+@media (max-width: 800px) {
+  .hero-visual { background-position: right 20% bottom -80px; }
 }
