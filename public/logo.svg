@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 48" width="240" height="48">
+  <defs>
+    <linearGradient id="c" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".35" stop-color="#c0c0c0"/>
+      <stop offset=".6" stop-color="#808080"/>
+      <stop offset="1" stop-color="#c0c0c0"/>
+    </linearGradient>
+  </defs>
+  <path d="M2 30 Q 10 14 18 30 T 34 30 T 50 30" fill="none" stroke="#000" stroke-width="3"/>
+  <text x="62" y="34" font-family="Arial Black, Arial, sans-serif" font-size="24" fill="#000" letter-spacing="1">Y2K WAVE</text>
+</svg>
