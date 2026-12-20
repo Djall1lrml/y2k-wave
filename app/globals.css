@@ -476,4 +476,19 @@ body {
     border-top: 1px solid var(--line);
     background-size: contain;
   }
+}/* ===== Hero: no desktop divider, star as mobile background (final) ===== */
+.hero-visual { border-left: 0; }
+
+@media (max-width: 800px) {
+  .hero { position: relative; overflow: hidden; grid-template-columns: 1fr; }
+  .hero-copy { position: relative; z-index: 1; padding: 40px 16px; }
+  .hero-visual {
+    position: absolute;
+    inset: 0;
+    min-height: 0;
+    border-top: 0;
+    background: #ffffff url("/images/star.jpg") right 20% center / contain no-repeat;
+    opacity: .14;
+    pointer-events: none;
+  }
 }
