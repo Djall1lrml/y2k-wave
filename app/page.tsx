@@ -22,22 +22,19 @@ export default async function HomePage() {
   return (
     <>
       <section className="hero">
-        <div className="hero-copy">
-          <h1>Timeless future.</h1>
-          <p className="sub">Accessories from another era</p>
-          <div className="row">
-            <a href="#featured" className="btn">Explore collection</a>
-            <Link href="/shop" className="btn ghost">Shop now</Link>
-          </div>
-        </div>
-        <div className="hero-art">
-          <div className="hero-art-text">
-            <span className="hero-tag">New collection</span>
-            <p>Limited drop. Chrome watches and metallic accessories, while stock lasts.</p>
-        </div>
-         <span className="hero-star" aria-hidden="true">★</span>
-       </div>
-      </section>
+  <div className="hero-copy">
+    <h1>Timeless future.</h1>
+    <p className="sub">Accessories from another era</p>
+    <div className="row">
+      <a href="#featured" className="btn">Explore collection</a>
+      <Link href="/shop" className="btn ghost">Shop now</Link>
+    </div>
+    <div className="hero-note">
+      <span className="hero-tag">New collection</span>
+      <p>Limited drop. Chrome watches and metallic accessories, while stock lasts.</p>
+    </div>
+  </div>
+</section>
 
       <section className="wrap section" id="categories">
         <h2>Categories</h2>

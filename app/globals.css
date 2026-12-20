@@ -373,3 +373,27 @@ body {
 }/* ===== Hero without image (final) ===== */
 .hero { background: #ffffff; border-bottom: 1px solid var(--line); }
 .hero-art { background: var(--chrome-grad); }
+/* ===== Hero: mosaic background, no grey panel (final) ===== */
+.hero {
+  display: block;
+  background:
+    linear-gradient(90deg, rgba(255,255,255,.92) 0%, rgba(255,255,255,.75) 55%, rgba(255,255,255,.35) 100%),
+    url("/images/mosaic-light.jpg") center / cover no-repeat;
+  border-bottom: 1px solid #8c8c8c;
+}
+.hero-copy { width: 100%; max-width: 1200px; margin: 0 auto; padding: 72px 16px; }
+.hero-note {
+  background: #ffffff; border: 1px solid #000;
+  padding: 16px; display: grid; gap: 8px;
+  max-width: 360px; margin-top: 8px;
+}
+.hero-tag { font-family: var(--font-mono), monospace; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: #4a4a4a; }
+.hero-note p { margin: 0; font-size: 15px; }
+@media (max-width: 800px) {
+  .hero {
+    background:
+      linear-gradient(180deg, rgba(255,255,255,.9) 0%, rgba(255,255,255,.82) 100%),
+      url("/images/mosaic-light.jpg") center / cover no-repeat;
+  }
+  .hero-copy { padding: 40px 16px; }
+}
