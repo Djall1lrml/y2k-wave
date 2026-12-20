@@ -404,4 +404,16 @@ body {
   .hero {
     background: url("/images/mosaic-light.jpg") center / cover no-repeat;
   }
+}/* ===== Hero: softened mosaic, halfway between original and white (final) ===== */
+.hero {
+  background:
+    linear-gradient(rgba(255,255,255,.45), rgba(255,255,255,.45)),
+    url("/images/mosaic-light.jpg") center / cover no-repeat;
+}
+@media (max-width: 800px) {
+  .hero {
+    background:
+      linear-gradient(rgba(255,255,255,.5), rgba(255,255,255,.5)),
+      url("/images/mosaic-light.jpg") center / cover no-repeat;
+  }
 }
