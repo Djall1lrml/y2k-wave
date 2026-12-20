@@ -20,7 +20,7 @@ export default async function PanelLayout({ children }: { children: ReactNode })
       <header className="admin-top">
         <div className="wrap admin-top-row">
           <Link href="/admin" className="admin-brand">
-            <img src="/logo.svg" alt="Y2K Wave" className="logo-img" />
+            <img src="/logo.jpg" alt="Y2K Wave" className="logo-img" />
             <span>Admin</span>
           </Link>
           <AdminNav />

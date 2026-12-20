@@ -29,7 +29,7 @@ export default function Nav() {
     <header className="nav">
       <div className="wrap nav-row">
         <Link href="/" aria-label="Y2K Wave home">
-          <img src="/logo.svg" alt="Y2K Wave" className="logo-img" />
+          <img src="/logo.jpg" alt="Y2K Wave" className="logo-img" />
         </Link>
         <nav className="nav-links" aria-label="Main">
           {links.map((l) => (
