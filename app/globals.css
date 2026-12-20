@@ -345,3 +345,29 @@ body {
 /* Ticker and footer */
 .ticker { color: #d9d9d9; }
 .site-footer { box-shadow: inset 0 3px 0 #9e9e9e; }
+/* ===== Mosaic textures (final) ===== */
+
+/* Hero: light silver mosaic behind a soft white layer, so the text stays readable */
+.hero {
+  background:
+    linear-gradient(90deg, rgba(255,255,255,.92) 0%, rgba(255,255,255,.75) 55%, rgba(255,255,255,.35) 100%),
+    url("/images/mosaic-light.jpg") center / cover no-repeat;
+  border-bottom: 1px solid #8c8c8c;
+}
+
+/* Footer: dark mosaic behind a black layer */
+.site-footer {
+  background:
+    linear-gradient(180deg, rgba(0,0,0,.82) 0%, rgba(0,0,0,.94) 100%),
+    url("/images/mosaic-dark.jpg") center / cover no-repeat;
+  box-shadow: inset 0 3px 0 #9e9e9e;
+}
+
+@media (max-width: 800px) {
+  /* On phones the text sits on top of the whole image, so make the white layer stronger */
+  .hero {
+    background:
+      linear-gradient(180deg, rgba(255,255,255,.9) 0%, rgba(255,255,255,.82) 100%),
+      url("/images/mosaic-light.jpg") center / cover no-repeat;
+  }
+}
