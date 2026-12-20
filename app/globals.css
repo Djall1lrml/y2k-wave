@@ -290,4 +290,23 @@ input[type="checkbox"], input[type="radio"] { width: auto; }
   .wrap { padding-left: 20px; padding-right: 20px; }
   .product-page { padding-top: 20px; padding-bottom: 40px; }
   .thumbs { gap: 6px; }
+}/* ===== Silver theme (final) ===== */
+:root {
+  --off: #d4d4d4;
+  --line: #a3a3a3;
+  --chrome: #4a4a4a;
+  --silver: #c0c0c0;
 }
+body {
+  background: linear-gradient(160deg, #f2f2f2 0%, #d4d4d4 45%, #b5b5b5 100%);
+  min-height: 100vh;
+}
+.admin-shell { background: transparent; }
+.admin-top, header.nav { background: #ffffff; }
+.card, .cat, .tile, .stat, .cart-line, .summary, .method, .about-points li, .table, .notice {
+  background: #ffffff;
+}
+.hero { background: #ffffff; }
+.about { background: #f5f5f5; }
+.section-label, .meta, .tile-desc { color: #4a4a4a; }
+.thumb-btn.is-active { border-color: #000; }
