@@ -494,4 +494,7 @@ body {
 }/* ===== Hide the note card on mobile (final) ===== */
 @media (max-width: 800px) {
   .hero-note { display: none; }
+}/* ===== Hero: taller on mobile (final) ===== */
+@media (max-width: 800px) {
+  .hero-copy { min-height: 460px; align-content: center; }
 }
