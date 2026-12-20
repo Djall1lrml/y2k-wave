@@ -396,4 +396,12 @@ body {
       url("/images/mosaic-light.jpg") center / cover no-repeat;
   }
   .hero-copy { padding: 40px 16px; }
+}/* ===== Hero: original mosaic colors (final) ===== */
+.hero {
+  background: url("/images/mosaic-light.jpg") center / cover no-repeat;
+}
+@media (max-width: 800px) {
+  .hero {
+    background: url("/images/mosaic-light.jpg") center / cover no-repeat;
+  }
 }
