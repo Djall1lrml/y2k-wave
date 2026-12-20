@@ -454,4 +454,26 @@ body {
   .hero { grid-template-columns: 1fr; }
   .hero-copy { padding: 40px 16px; }
   .hero-visual { min-height: 300px; border-left: 0; border-top: 1px solid var(--line); }
+}/* ===== Hero: star artwork on the right, white text side (final) ===== */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #ffffff;
+  border-bottom: 1px solid var(--line);
+}
+.hero-copy { padding: 72px 40px; display: grid; gap: 22px; align-content: center; }
+.hero-visual {
+  min-height: 460px;
+  background: #ffffff url("/images/star.jpg") center / cover no-repeat;
+  border-left: 1px solid var(--line);
+}
+@media (max-width: 800px) {
+  .hero { grid-template-columns: 1fr; }
+  .hero-copy { padding: 40px 16px; }
+  .hero-visual {
+    min-height: 280px;
+    border-left: 0;
+    border-top: 1px solid var(--line);
+    background-size: contain;
+  }
 }
