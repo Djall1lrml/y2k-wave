@@ -505,5 +505,5 @@ body {
   .hero-visual { background-position: right 20% bottom 0; }
 }/* ===== Hero: star lower on mobile, more (final) ===== */
 @media (max-width: 800px) {
-  .hero-visual { background-position: right 20% bottom -80px; }
+  .hero-visual { background-position: right 20% bottom -70px; }
 }
