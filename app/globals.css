@@ -497,4 +497,7 @@ body {
 }/* ===== Hero: taller on mobile (final) ===== */
 @media (max-width: 800px) {
   .hero-copy { min-height: 460px; align-content: center; }
+}/* ===== Hero: text higher on mobile (final) ===== */
+@media (max-width: 800px) {
+  .hero-copy { align-content: start; padding-top: 24px; }
 }
