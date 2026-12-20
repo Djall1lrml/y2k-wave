@@ -17,7 +17,7 @@ h1 { font-size: clamp(30px, 6vw, 72px); }
 h2 { font-size: clamp(22px, 4vw, 28px); }
 :focus-visible { outline: 2px solid var(--black); outline-offset: 2px; }
 .wrap { max-width: 1200px; margin: 0 auto; padding: 0 16px; }
-.section { padding: 48px 0; }
+.section { padding-top: 48px; padding-bottom: 48px; }
 .meta { font-family: var(--font-mono), monospace; font-size: 12px; color: var(--chrome); }
 .price { font-family: var(--font-mono), monospace; }
 .old { text-decoration: line-through; color: var(--chrome); margin-left: 6px; font-family: var(--font-mono), monospace; font-size: 13px; }
@@ -268,4 +268,26 @@ input[type="checkbox"], input[type="radio"] { width: auto; }
 @media (max-width: 700px) {
   .footer-grid { grid-template-columns: 1fr 1fr; }
   .footer-brand { grid-column: 1 / -1; }
+}/* ===== Product page ===== */
+.product-page { padding-top: 32px; padding-bottom: 56px; }
+.product-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+.product-info { display: grid; gap: 16px; min-width: 0; }
+.product-info h1 { font-size: clamp(28px, 5vw, 44px); overflow-wrap: anywhere; }
+.main-img { background: var(--white); border: 1px solid var(--line); aspect-ratio: 1; display: grid; place-items: center; overflow: hidden; }
+.main-img img { width: 100%; height: 100%; object-fit: cover; }
+.thumbs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-top: 10px; }
+.thumb-btn { padding: 0; border: 1px solid var(--line); background: var(--white); cursor: pointer; aspect-ratio: 1; overflow: hidden; }
+.thumb-btn img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.thumb-btn.is-active { border: 2px solid var(--black); }
+.thumb-btn:hover { border-color: var(--silver); }
+.big-price { font-family: var(--font-mono), monospace; font-size: 26px; }
+
+/* Mobile: keep content away from the screen edges */
+@media (max-width: 800px) {
+  .product-layout { grid-template-columns: 1fr; gap: 24px; }
+}
+@media (max-width: 600px) {
+  .wrap { padding-left: 20px; padding-right: 20px; }
+  .product-page { padding-top: 20px; padding-bottom: 40px; }
+  .thumbs { gap: 6px; }
 }
