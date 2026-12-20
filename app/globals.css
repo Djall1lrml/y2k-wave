@@ -370,4 +370,6 @@ body {
       linear-gradient(180deg, rgba(255,255,255,.9) 0%, rgba(255,255,255,.82) 100%),
       url("/images/mosaic-light.jpg") center / cover no-repeat;
   }
-}
+}/* ===== Hero without image (final) ===== */
+.hero { background: #ffffff; border-bottom: 1px solid var(--line); }
+.hero-art { background: var(--chrome-grad); }
