@@ -491,4 +491,7 @@ body {
     opacity: .14;
     pointer-events: none;
   }
+}/* ===== Hide the note card on mobile (final) ===== */
+@media (max-width: 800px) {
+  .hero-note { display: none; }
 }
