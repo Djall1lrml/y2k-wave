@@ -30,9 +30,13 @@ export default async function HomePage() {
             <Link href="/shop" className="btn ghost">Shop now</Link>
           </div>
         </div>
-        <div className="hero-art" aria-hidden="true">
-          <span className="hero-star">★</span>
+        <div className="hero-art">
+          <div className="hero-art-text">
+            <span className="hero-tag">New collection</span>
+            <p>Limited drop. Chrome watches and metallic accessories, while stock lasts.</p>
         </div>
+         <span className="hero-star" aria-hidden="true">★</span>
+       </div>
       </section>
 
       <section className="wrap section" id="categories">

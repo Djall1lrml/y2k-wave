@@ -202,4 +202,24 @@ input[type="checkbox"], input[type="radio"] { width: auto; }
 }.hero-art {
   min-height: 340px; position: relative;
   background: url("/images/hero.svg") center / cover no-repeat, var(--chrome-grad);
+}/* Logo with name beside it */
+.brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.brand .logo-img { height: 34px; width: auto; flex: 0 0 auto; }
+.brand-text { font-family: var(--font-display), sans-serif; font-size: 18px; letter-spacing: .04em; white-space: nowrap; }
+.brand-sub { font-family: var(--font-mono), monospace; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--chrome); white-space: nowrap; }
+.admin-brand { display: flex; align-items: center; gap: 10px; }
+@media (max-width: 480px) {
+  .brand-text { font-size: 15px; }
+  .brand .logo-img { height: 28px; }
+}/* Text card on the hero image */
+.hero-art-text {
+  position: absolute; left: 20px; bottom: 44px;
+  max-width: min(360px, calc(100% - 40px));
+  background: var(--white); border: 1px solid var(--black);
+  padding: 16px; display: grid; gap: 8px;
+}
+.hero-tag { font-family: var(--font-mono), monospace; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--chrome); }
+.hero-art-text p { margin: 0; font-size: 15px; }
+@media (max-width: 800px) {
+  .hero-art-text { left: 12px; right: 12px; bottom: 36px; max-width: none; }
 }
