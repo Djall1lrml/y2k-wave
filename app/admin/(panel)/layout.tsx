@@ -4,6 +4,7 @@ import type { ReactNode } from "react";
 import { createClient } from "@/lib/supabase/server";
 import { signOut } from "@/app/admin/actions";
 import OrderAlerts from "@/components/OrderAlerts";
+import AdminNav from "@/components/AdminNav";
 
 export default async function PanelLayout({ children }: { children: ReactNode }) {
   const supabase = createClient();
@@ -15,24 +16,27 @@ export default async function PanelLayout({ children }: { children: ReactNode })
   if (!isAdmin) redirect("/admin/login");
 
   return (
-    <div className="wrap admin">
-      <aside>
-        <nav aria-label="Admin">
-          <Link href="/admin">Dashboard</Link>
-          <Link href="/admin/orders">Orders</Link>
-          <Link href="/admin/products">Products</Link>
-          <Link href="/admin/categories">Categories</Link>
-          <Link href="/admin/wilayas">Delivery</Link>
-          <Link href="/" target="_blank">View store ↗</Link>
-          <form action={signOut}>
-            <button className="btn ghost" type="submit" style={{ padding: "6px 0", border: 0 }}>Log out</button>
-          </form>
-        </nav>
-      </aside>
-      <div style={{ minWidth: 0 }}>
+    <div className="admin-shell">
+      <header className="admin-top">
+        <div className="wrap admin-top-row">
+          <Link href="/admin" className="admin-brand">
+            <img src="/logo.svg" alt="Y2K Wave" className="logo-img" />
+            <span>Admin</span>
+          </Link>
+          <AdminNav />
+          <div className="admin-actions">
+            <Link href="/" target="_blank" className="meta">View store ↗</Link>
+            <form action={signOut}>
+              <button className="btn ghost" type="submit">Log out</button>
+            </form>
+          </div>
+        </div>
+      </header>
+
+      <main className="wrap admin-main">
         <OrderAlerts />
         {children}
-      </div>
+      </main>
     </div>
   );
 }

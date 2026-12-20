@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e2e2e2"/>
+    </linearGradient>
+    <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".3" stop-color="#c0c0c0"/>
+      <stop offset=".55" stop-color="#808080"/>
+      <stop offset=".8" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#c0c0c0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#c0c0c0" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M80 0H0V80" fill="none" stroke="#c0c0c0" stroke-width="1" opacity=".4"/>
+    </pattern>
+  </defs>
+
+  <!-- background -->
+  <rect width="1600" height="1200" fill="url(#bg)"/>
+  <rect width="1600" height="1200" fill="url(#grid)"/>
+  <circle cx="1000" cy="600" r="520" fill="url(#glow)" opacity=".8"/>
+  <circle cx="1000" cy="600" r="420" fill="none" stroke="#808080" stroke-width="2" opacity=".5"/>
+  <circle cx="1000" cy="600" r="470" fill="none" stroke="#c0c0c0" stroke-width="2" stroke-dasharray="4 12"/>
+
+  <!-- straps -->
+  <rect x="900" y="60" width="200" height="330" rx="26" fill="#f0f0f0" stroke="url(#chrome)" stroke-width="10"/>
+  <rect x="900" y="810" width="200" height="330" rx="26" fill="#f0f0f0" stroke="url(#chrome)" stroke-width="10"/>
+  <g stroke="#c0c0c0" stroke-width="3">
+    <line x1="920" y1="150" x2="1080" y2="150"/>
+    <line x1="920" y1="200" x2="1080" y2="200"/>
+    <line x1="920" y1="250" x2="1080" y2="250"/>
+    <line x1="920" y1="900" x2="1080" y2="900"/>
+    <line x1="920" y1="950" x2="1080" y2="950"/>
+    <line x1="920" y1="1000" x2="1080" y2="1000"/>
+  </g>
+
+  <!-- case -->
+  <circle cx="1000" cy="600" r="270" fill="url(#chrome)" stroke="#808080" stroke-width="3"/>
+  <circle cx="1000" cy="600" r="246" fill="#ffffff" stroke="#c0c0c0" stroke-width="2"/>
+  <circle cx="1000" cy="600" r="200" fill="none" stroke="#e0e0e0" stroke-width="2"/>
+
+  <!-- hour markers -->
+  <g stroke="#000" stroke-width="5">
+    <line x1="1000" y1="390" x2="1000" y2="420"/>
+    <line x1="1000" y1="390" x2="1000" y2="420" transform="rotate(90 1000 600)"/>
+    <line x1="1000" y1="390" x2="1000" y2="420" transform="rotate(180 1000 600)"/>
+    <line x1="1000" y1="390" x2="1000" y2="420" transform="rotate(270 1000 600)"/>
+  </g>
+  <g stroke="#808080" stroke-width="2">
+    <line x1="1000" y1="390" x2="1000" y2="408" transform="rotate(30 1000 600)"/>
+    <line x1="1000" y1="390" x2="1000" y2="408" transform="rotate(60 1000 600)"/>
+    <line x1="1000" y1="390" x2="1000" y2="408" transform="rotate(120 1000 600)"/>
+    <line x1="1000" y1="390" x2="1000" y2="408" transform="rotate(150 1000 600)"/>
+    <line x1="1000" y1="390" x2="1000" y2="408" transform="rotate(210 1000 600)"/>
+    <line x1="1000" y1="390" x2="1000" y2="408" transform="rotate(240 1000 600)"/>
+    <line x1="1000" y1="390" x2="1000" y2="408" transform="rotate(300 1000 600)"/>
+    <line x1="1000" y1="390" x2="1000" y2="408" transform="rotate(330 1000 600)"/>
+  </g>
+
+  <!-- digital panel -->
+  <rect x="940" y="650" width="120" height="44" rx="4" fill="#000"/>
+  <text x="1000" y="682" text-anchor="middle" font-family="JetBrains Mono, Courier New, monospace" font-size="22" fill="#ffffff">23:59</text>
+
+  <!-- hands -->
+  <line x1="1000" y1="600" x2="1000" y2="450" stroke="#000" stroke-width="10" stroke-linecap="round" transform="rotate(60 1000 600)"/>
+  <line x1="1000" y1="600" x2="1000" y2="410" stroke="#000" stroke-width="6" stroke-linecap="round" transform="rotate(-30 1000 600)"/>
+  <line x1="1000" y1="650" x2="1000" y2="380" stroke="#808080" stroke-width="2" transform="rotate(150 1000 600)"/>
+  <circle cx="1000" cy="600" r="12" fill="url(#chrome)" stroke="#000" stroke-width="2"/>
+
+  <!-- frame and labels -->
+  <rect x="60" y="60" width="1480" height="1080" fill="none" stroke="#808080" stroke-width="2" stroke-dasharray="12 8"/>
+  <text x="120" y="130" font-family="JetBrains Mono, Courier New, monospace" font-size="26" fill="#808080">SYS.07 // 2026.12.20</text>
+  <text x="120" y="1080" font-family="JetBrains Mono, Courier New, monospace" font-size="22" fill="#808080">FIG.01 / CHROME SERIES</text>
+  <text x="1480" y="1080" text-anchor="end" font-family="JetBrains Mono, Courier New, monospace" font-size="22" fill="#808080">WATER RES. 50M</text>
+  <text x="180" y="560" font-family="Arial, sans-serif" font-size="72" fill="#000">★</text>
+  <text x="1360" y="300" font-family="Arial, sans-serif" font-size="48" fill="#808080">✦</text>
+  <text x="1240" y="1010" font-family="Arial, sans-serif" font-size="36" fill="#000">★</text>
+</svg>

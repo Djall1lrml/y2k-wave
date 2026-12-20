@@ -166,3 +166,40 @@ input[type="checkbox"], input[type="radio"] { width: auto; }
   .admin { display: block; padding: 0; }
   body { background: #fff; }
 }
+/* ===== Admin shell ===== */
+.admin-shell { min-height: 100vh; background: var(--off); }
+.admin-top { position: sticky; top: 0; z-index: 20; background: var(--white); border-bottom: 1px solid var(--line); }
+.admin-top-row { display: flex; align-items: center; gap: 12px 24px; padding-top: 10px; padding-bottom: 10px; flex-wrap: wrap; }
+.admin-brand { display: flex; align-items: center; gap: 10px; font-family: var(--font-mono), monospace; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; }
+.admin-brand .logo-img { height: 28px; }
+.admin-nav { display: flex; gap: 4px; overflow-x: auto; flex: 1 1 auto; min-width: 0; scrollbar-width: none; }
+.admin-nav::-webkit-scrollbar { display: none; }
+.admin-nav a { padding: 8px 12px; border: 1px solid transparent; font-size: 14px; white-space: nowrap; }
+.admin-nav a:hover { border-color: var(--silver); }
+.admin-nav a[aria-current="page"] { background: var(--black); color: var(--white); }
+.admin-actions { display: flex; align-items: center; gap: 14px; margin-left: auto; }
+.admin-actions .btn { padding: 8px 12px; font-size: 12px; }
+.admin-main { padding-top: 28px; padding-bottom: 56px; }
+
+@media (max-width: 700px) {
+  .admin-nav { order: 3; flex-basis: 100%; }
+  .admin-actions { margin-left: 0; }
+  .admin-main { padding-top: 20px; }
+}
+
+/* Dashboard tiles: two per row on phones, four on desktop */
+.section-label { font-family: var(--font-mono), monospace; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--chrome); margin: 0 0 12px; }
+.tile-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-bottom: 36px; }
+.tile { background: var(--white); border: 1px solid var(--line); padding: 16px; display: grid; gap: 8px; align-content: space-between; min-height: 130px; }
+.tile:hover { border-color: var(--black); }
+.tile-title { font-family: var(--font-display), sans-serif; font-size: 17px; text-transform: uppercase; }
+.tile-desc { font-size: 13px; color: var(--chrome); }
+.tile-foot { display: flex; justify-content: space-between; align-items: end; font-family: var(--font-mono), monospace; font-size: 12px; }
+.tile-foot .arrow { font-size: 18px; }
+@media (min-width: 900px) {
+  .tile-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+  .tile { padding: 22px; }
+}.hero-art {
+  min-height: 340px; position: relative;
+  background: url("/images/hero.svg") center / cover no-repeat, var(--chrome-grad);
+}

@@ -24,7 +24,7 @@ export default function Nav() {
     if (!query) return pathname === path && !category;
     return pathname === path && category === new URLSearchParams(query).get("category");
   }
-
+  if (pathname.startsWith("/admin")) return null;
   return (
     <header className="nav">
       <div className="wrap nav-row">
