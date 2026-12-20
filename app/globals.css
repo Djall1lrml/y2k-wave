@@ -417,3 +417,20 @@ body {
       url("/images/mosaic-light.jpg") center / cover no-repeat;
   }
 }
+/* ===== Header: hide search on small screens (final) ===== */
+@media (max-width: 860px) {
+  .nav-row .search { display: none; }
+}
+/* ===== Hero: stronger soften, closer to the first version (final) ===== */
+.hero {
+  background:
+    linear-gradient(rgba(255,255,255,.7), rgba(255,255,255,.7)),
+    url("/images/mosaic-light.jpg") center / cover no-repeat;
+}
+@media (max-width: 800px) {
+  .hero {
+    background:
+      linear-gradient(rgba(255,255,255,.75), rgba(255,255,255,.75)),
+      url("/images/mosaic-light.jpg") center / cover no-repeat;
+  }
+}
