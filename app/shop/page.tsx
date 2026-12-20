@@ -52,7 +52,9 @@ export default async function ShopPage({ searchParams }: { searchParams: SearchP
 
   return (
     <section className="wrap section shop">
-      <aside className="side">
+      <details className="side-panel">
+  <summary className="btn ghost">Filters and categories</summary>
+  <div className="side">
         <nav aria-label="Categories">
           <ul>
             <li><Link href="/shop" aria-current={!category ? "page" : undefined}>All</Link></li>
@@ -90,7 +92,8 @@ export default async function ShopPage({ searchParams }: { searchParams: SearchP
           </label>
           <button className="btn" type="submit">Apply</button>
         </form>
-      </aside>
+        </div>
+</details>
 
       <div style={{ minWidth: 0 }}>
         <div className="page-title">

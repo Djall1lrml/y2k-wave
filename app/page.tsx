@@ -2,7 +2,7 @@ import Link from "next/link";
 import { createClient } from "@/lib/supabase/server";
 import ProductCard from "@/components/ProductCard";
 import type { ProductRow } from "@/lib/types";
-
+import HeroVisual from "@/components/HeroVisual";
 export default async function HomePage() {
   const supabase = createClient();
 
@@ -34,6 +34,7 @@ export default async function HomePage() {
       <p>Limited drop. Chrome watches and metallic accessories, while stock lasts.</p>
     </div>
   </div>
+  <HeroVisual />
 </section>
 
       <section className="wrap section" id="categories">
